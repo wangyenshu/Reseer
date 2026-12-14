@@ -5,6 +5,7 @@
 - 只收录明文 SWF（文件头 `CWS`）；官方的 `dll/RobotAppDLL.swf`、`dll/RobotCoreDLL.swf` 是加密的，没有使用。
 - 每个模块都核对过：它引用的 `com.robot.*` 类在当前客户端中都存在。`TaskPanel_142.swf`、`TaskPanel_795.swf` 引用了客户端没有的 `TaskController_142`、`TaskController_795`，所以没有收录。
 - 这些是官方现在提供的版本，不一定与 2010 年的文件逐字节相同。
+- `resource/item/throw/icon/` 是投掷道具（600002–600060）在射击面板里的图标；仓库原有的 600001–600005、600017 与 CDN 上的逐字节相同，其余 52 个为补回。CDN 上 600053、600054 两个图标已不存在。投掷动画 `resource/item/throw/animate/` 在 CDN 上已全部不存在，未能补回。
 
 | 路径（相对 `gameres/root/`） | 字节 | SHA-256 |
 | --- | ---: | --- |
@@ -56,6 +57,58 @@
 | `resource/bounsMovie/task_947_2.swf` | 949269 | `a599fb9a62caa947616bb5ef8e68222d67c933dd675dc14f6cd0645eb2b6df90` |
 | `resource/bounsMovie/task_947_3.swf` | 405496 | `f3f909352ff57a2c45eabe67c84c1f529dfbba3a1d6cdceb43ebf4274bb3e088` |
 | `resource/eff/shotEffect.swf` | 410483 | `519cd81f7f328d2089063974d6909a39ee6f893aae78e37aaeb651b49cdc78b0` |
+| `resource/item/throw/icon/600006.swf` | 1843 | `6dfe130ec90dbe6799c4dace8c79d6ddd92c42b1529f71196efcddb3b083857c` |
+| `resource/item/throw/icon/600007.swf` | 1343 | `c3d6b71b1f8641f6138419df910c2c751c6edbaa0d41defc9689ed1398b4b99d` |
+| `resource/item/throw/icon/600008.swf` | 2183 | `2bcd3a21d79acfc214e000bbd8b7e6d201b92a43bcc994b2c6feac4888596a35` |
+| `resource/item/throw/icon/600009.swf` | 1882 | `3fafae5ee1c63521b1ef40c768a27f9be8b02836231e267ffce0c8fa3b578d7e` |
+| `resource/item/throw/icon/600010.swf` | 2139 | `d8cbdc2b8f09a87eff19752c7e7bb03cd60f19446c24e4bc2d6abd0b45d88f85` |
+| `resource/item/throw/icon/600011.swf` | 2114 | `f33944fd107c5331e9f657a24e9269f2d59583b6c4e92bdd3e18f87817a56619` |
+| `resource/item/throw/icon/600012.swf` | 3852 | `de42f8c8d38982edfa6e9a1b30b7e2fb772bd7f39e9e348bd996fb55a71d9efe` |
+| `resource/item/throw/icon/600013.swf` | 2433 | `ea75a59560a03e63779a59bd9a7e65a793f4336bb720912d55c37580f967fdb0` |
+| `resource/item/throw/icon/600014.swf` | 1428 | `895ebfc6f77669e3e8dd2cad63470cd1625195f57b0f148efbdf35f1ef7fac7e` |
+| `resource/item/throw/icon/600015.swf` | 1872 | `888af314a9318303c269d7adac00557f3891d6623c3041476b0a901a7bf3105b` |
+| `resource/item/throw/icon/600016.swf` | 2141 | `744fb67f9ef9b37a4bd806ba6fce519f8e9bce47700682e4005936fd0752537c` |
+| `resource/item/throw/icon/600018.swf` | 2355 | `5ff5329b110302502eafcdb65b037b9a6e96c31375fa3c6fd3842a894bcaff3c` |
+| `resource/item/throw/icon/600019.swf` | 3657 | `efd629ab57db90bb9cff7bc076baf5860501a0ef584ee84bf6106a298f7c27f6` |
+| `resource/item/throw/icon/600020.swf` | 1860 | `a7f4c37fa22c965519a12e4415f01d8170d092a211fb85dcb1d8da52562b287a` |
+| `resource/item/throw/icon/600021.swf` | 2200 | `ef39916a8238094a7eee562bd309d8e28ad6b3f156632681ba9e07e90a691cf8` |
+| `resource/item/throw/icon/600022.swf` | 2201 | `e5174cd50bc479f91f9f142f655bce2ede41ed0116557ae65d7dc489ab1321c1` |
+| `resource/item/throw/icon/600023.swf` | 2881 | `f10997c55f110c4a3fa64a3fc69579b43fa1e02a25a977bce1a00b0fcbaa6244` |
+| `resource/item/throw/icon/600024.swf` | 2133 | `8ac623fbe59e5617c9c4dede094b4e72b68bc3b52b1e11629ecebfba38051206` |
+| `resource/item/throw/icon/600025.swf` | 3981 | `f9b50b285310416b53bfddf2a9c84f2268daf49047aff885580660cd25c3af66` |
+| `resource/item/throw/icon/600026.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600027.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600028.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600029.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600030.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600031.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600032.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600033.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600034.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600035.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600036.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600037.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600038.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600039.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600040.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600041.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600042.swf` | 2690 | `5a6b94f4a02b70e52f7c9746b5b5f69709d2bec186b0539b518110434064dafb` |
+| `resource/item/throw/icon/600043.swf` | 3956 | `731a4e258bcd86c627284093fde002dbd3ce4b74ebea484d7167f96a32096d96` |
+| `resource/item/throw/icon/600044.swf` | 4314 | `56f9f1e412fd1cdccbc50380f38b42d45d385ded22bca88290c8951b4dbf52a9` |
+| `resource/item/throw/icon/600045.swf` | 4523 | `976ec23c880bb3240a624aa7150accf8bed1255fe41d9107386402e487d66c49` |
+| `resource/item/throw/icon/600046.swf` | 2912 | `95cd2c68cd665cdba40d323fbd87361128ce5e9c26651f5913546ccbb4123488` |
+| `resource/item/throw/icon/600047.swf` | 3017 | `f9d9c3e6b9dc80a2df2a7314a4877eb5b2e968593fa8fac503df970c355828e6` |
+| `resource/item/throw/icon/600048.swf` | 3068 | `785c266d2b9876c6334b58cde6cf680ac937fd2cf542372f597542a08df43624` |
+| `resource/item/throw/icon/600049.swf` | 3159 | `e244aac944ca6e6fb0e48825a95b7f64f66906f637eac0e8257cdaa1ee6bb0e9` |
+| `resource/item/throw/icon/600050.swf` | 1318 | `fa1f7f9e7c885ec496644b0319f497024d814a5c45d439d0c3a9ba66c72e7bd3` |
+| `resource/item/throw/icon/600051.swf` | 2133 | `8ac623fbe59e5617c9c4dede094b4e72b68bc3b52b1e11629ecebfba38051206` |
+| `resource/item/throw/icon/600052.swf` | 1096 | `557efbeaec3a7a4bf9d753cf73c223bea169ed905d31c9dcd0088eb14b6a229e` |
+| `resource/item/throw/icon/600055.swf` | 1669 | `41416f03437e6eee5538dd630cc4867fdb18098ccd195b80d897c641db1b59fc` |
+| `resource/item/throw/icon/600056.swf` | 1877 | `9db087779fa6a8eac38c670b582fe76e4c848d6e7a9b7fb94214e7a9e747cc0f` |
+| `resource/item/throw/icon/600057.swf` | 2458 | `9729d5a2ede4de37f996fca89bdb12d39b813073835a946a2b2d321d5007bab1` |
+| `resource/item/throw/icon/600058.swf` | 1704 | `d4b552d46009114bb004270788aef4b783c234adc3976321a55042eec3451857` |
+| `resource/item/throw/icon/600059.swf` | 1464 | `6c77249c21f3a2e7b5a7570409ee2556924b0d0b695a23958148a469987d032a` |
+| `resource/item/throw/icon/600060.swf` | 1434 | `8fcf59355857eddf4d15ba9b61178f4740cc9a95ab2f16ee684fb6f5494bff97` |
 | `resource/module/RequestCode/registerCode.swf` | 50200 | `72c35c5506c34d15ce32f69839863a7fbfd5add5ccf865ccc315ff03317079f7` |
 | `resource/task/icon/131.swf` | 7738 | `f2ee1cd25dd55d1a6d7a449c88918f0a87b2b25ccf0a30b463fb0ae4b3d92cf2` |
 | `resource/task/icon/142.swf` | 16653 | `a734130b4c157dbc2f943adcc2d3932ba9e07dd1111ce533db15f7dae4333bae` |
